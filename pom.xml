@@ -21,11 +21,11 @@
         <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
         <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
 
-        <surefire-plugin.version>3.6.1</surefire-plugin.version>
-        <enforcer-plugin.version>3.7.0</enforcer-plugin.version>
+        <surefire-plugin.version>3.7.0</surefire-plugin.version>
+        <enforcer-plugin.version>3.8.0</enforcer-plugin.version>
         <dependency-plugin.version>3.11.0</dependency-plugin.version>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
-        <source-plugin.version>3.4.0</source-plugin.version>
+        <source-plugin.version>3.5.0</source-plugin.version>
         <javadoc-plugin.version>3.12.0</javadoc-plugin.version>
         <gpg-plugin.version>3.2.8</gpg-plugin.version>
         <sonatype-plugin.version>0.12.0</sonatype-plugin.version>
